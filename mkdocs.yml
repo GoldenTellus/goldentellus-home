@@ -5,6 +5,7 @@ repo_name: GoldenTellus/goldentellus-home
 theme:
   name: material
   language: zh
+  font: false
   features:
     - navigation.tabs
     - navigation.sections
@@ -27,12 +28,12 @@ theme:
       primary: deep orange
       accent: amber
 nav:
-  - Home: index.md
-  - For Developers: for-developers.md
-  - For Enterprises: for-enterprise.md
-  - Capabilities: capabilities.md
-  - SNAO Overview: snao-overview.md
-  - Contributing: CONTRIBUTING.md
+  - 首页: index.md
+  - 开发者: for-developers.md
+  - 企业: for-enterprise.md
+  - 能力库: capabilities.md
+  - SNAO 概览: snao-overview.md
+  - 贡献指南: CONTRIBUTING.md
 markdown_extensions:
   - admonition
   - attr_list
